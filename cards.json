@@ -58,5 +58,281 @@
     "front": "Imagine a server that is not failing now: If it ___ (fail), the agents ___ (stop) working.",
     "back": "If it failed, the agents would stop working.\nImagined situation: if + past form, would + base verb. Real possibility: If it fails, the agents will stop working.",
     "tags": "grammar conditionals"
+  },
+  {
+    "card_id": "en-0011",
+    "front": "Fix: What permission I need to set?",
+    "back": "What permission do I need to set?\nIn a present-tense question with I, use do + subject + base verb.",
+    "tags": "grammar questions practice_variant"
+  },
+  {
+    "card_id": "en-0012",
+    "front": "Fix: How it compare with the other tool?",
+    "back": "How does it compare with the other tool?\nWith it, use does + base verb in a present-tense question.",
+    "tags": "grammar questions practice_variant"
+  },
+  {
+    "card_id": "en-0013",
+    "front": "Turn into a question: A Mac can support four displays. (Ask how many.)",
+    "back": "How many displays can a Mac support?\nPut the question phrase first, then can + subject + base verb.",
+    "tags": "grammar questions practice_variant"
+  },
+  {
+    "card_id": "en-0014",
+    "front": "Turn into a why-question: He didn't attend yesterday's meeting.",
+    "back": "Why didn't he attend yesterday's meeting?\nAfter didn't, use the base verb, not attended.",
+    "tags": "grammar past_questions practice_variant"
+  },
+  {
+    "card_id": "en-0015",
+    "front": "Combine: How does it work? → Can you explain ___?",
+    "back": "Can you explain how it works?\nAn embedded question uses statement word order: it works.",
+    "tags": "grammar indirect_questions practice_variant"
+  },
+  {
+    "card_id": "en-0016",
+    "front": "Combine: Are the workers available? → Do you know whether ___?",
+    "back": "Do you know whether the workers are available?\nKeep subject before verb inside the embedded question.",
+    "tags": "grammar indirect_questions practice_variant"
+  },
+  {
+    "card_id": "en-0017",
+    "front": "Change the subject to plural: The agent checks the result.",
+    "back": "The agents check the result.\nUse checks for one third-person subject; check for multiple agents.",
+    "tags": "grammar subject_verb_agreement practice_variant"
+  },
+  {
+    "card_id": "en-0018",
+    "front": "Fill in the blanks: Each agent ___ (have) a role. All agents ___ (have) a role.",
+    "back": "Each agent has a role. All agents have a role.\nEach takes singular agreement; all + plural noun takes plural agreement.",
+    "tags": "grammar subject_verb_agreement practice_variant"
+  },
+  {
+    "card_id": "en-0019",
+    "front": "Fix: One of the servers are down.",
+    "back": "One of the servers is down.\nOne is singular, even when the noun after of is plural.",
+    "tags": "grammar subject_verb_agreement practice_variant"
+  },
+  {
+    "card_id": "en-0020",
+    "front": "Fix: Our experiments was successful.",
+    "back": "Our experiments were successful.\nUse were with plural subjects in the past.",
+    "tags": "grammar subject_verb_agreement practice_variant"
+  },
+  {
+    "card_id": "en-0021",
+    "front": "Fill in: The other workers ___ (execute) the tasks, while the lead ___ (review) them.",
+    "back": "The other workers execute the tasks, while the lead reviews them.\nPlural workers take execute; a singular lead takes reviews.",
+    "tags": "grammar subject_verb_agreement practice_variant"
+  },
+  {
+    "card_id": "en-0022",
+    "front": "Change to singular: They have a backup and do daily checks.",
+    "back": "She has a backup and does daily checks.\nWith she, have → has and do → does.",
+    "tags": "grammar subject_verb_agreement practice_variant"
+  },
+  {
+    "card_id": "en-0023",
+    "front": "Translate: 主代理負責分派任務。",
+    "back": "The main agent is responsible for distributing tasks.\nLearn the whole chunk responsible for + -ing.",
+    "tags": "grammar prepositions practice_variant"
+  },
+  {
+    "card_id": "en-0024",
+    "front": "Fix: The workers are responsible of validating the results.",
+    "back": "The workers are responsible for validating the results.\nResponsible takes for, not of.",
+    "tags": "grammar prepositions practice_variant"
+  },
+  {
+    "card_id": "en-0025",
+    "front": "Replace 'responsible for' with 'in charge': She is responsible for planning.",
+    "back": "She is in charge of planning.\nResponsible for and in charge of are different fixed phrases.",
+    "tags": "grammar prepositions practice_variant"
+  },
+  {
+    "card_id": "en-0026",
+    "front": "Translate: 我不確定誰應該負責審查。 (Use responsible.)",
+    "back": "I'm not sure who should be responsible for reviewing.\nUse responsible for + -ing even inside a longer sentence.",
+    "tags": "grammar prepositions practice_variant"
+  },
+  {
+    "card_id": "en-0027",
+    "front": "Fix: We're discussing about the architecture.",
+    "back": "We're discussing the architecture.\nDiscuss takes an object directly; talk about takes about.",
+    "tags": "grammar prepositions practice_variant"
+  },
+  {
+    "card_id": "en-0028",
+    "front": "Fix: This value is only available in runtime.",
+    "back": "This value is only available at runtime.\nAt runtime is the conventional technical expression.",
+    "tags": "grammar prepositions practice_variant"
+  },
+  {
+    "card_id": "en-0029",
+    "front": "Fill in: The choice depends ___ the available resources.",
+    "back": "The choice depends on the available resources.\nRemember the complete phrase depend on.",
+    "tags": "grammar prepositions practice_variant"
+  },
+  {
+    "card_id": "en-0030",
+    "front": "Fix: I need paid plan.",
+    "back": "I need a paid plan.\nUse a/an with a nonspecific singular countable noun.",
+    "tags": "grammar articles practice_variant"
+  },
+  {
+    "card_id": "en-0031",
+    "front": "Fix: What is best way to deploy it?",
+    "back": "What is the best way to deploy it?\nA superlative before a noun normally takes the.",
+    "tags": "grammar articles practice_variant"
+  },
+  {
+    "card_id": "en-0032",
+    "front": "Fill in: We need ___ API and ___ user interface. (Both are new.)",
+    "back": "We need an API and a user interface.\nChoose a/an based on the first sound, not spelling.",
+    "tags": "grammar articles practice_variant"
+  },
+  {
+    "card_id": "en-0033",
+    "front": "Fix: We received many incoming quote.",
+    "back": "We received many incoming quotes.\nMany is followed by a plural countable noun.",
+    "tags": "grammar plurals practice_variant"
+  },
+  {
+    "card_id": "en-0034",
+    "front": "Fix: We need clear acceptance criterias.",
+    "back": "We need clear acceptance criteria.\nCriterion is singular; criteria is plural.",
+    "tags": "grammar plurals practice_variant"
+  },
+  {
+    "card_id": "en-0035",
+    "front": "Translate: 這個系統能處理這麼多流量嗎？ (Use this much.)",
+    "back": "Can this system handle this much traffic?\nTraffic is uncountable: this much traffic; this many requests.",
+    "tags": "grammar countable_nouns practice_variant"
+  },
+  {
+    "card_id": "en-0036",
+    "front": "Fix: Could this tool be have better performance?",
+    "back": "Could this tool have better performance?\nCould + base verb; do not insert be before have.",
+    "tags": "grammar verb_forms practice_variant"
+  },
+  {
+    "card_id": "en-0037",
+    "front": "Fix: Is this tool build for developers?",
+    "back": "Is this tool built for developers?\nPassive voice uses be + past participle: built.",
+    "tags": "grammar passive practice_variant"
+  },
+  {
+    "card_id": "en-0038",
+    "front": "Fix: Can you help me finds some good examples?",
+    "back": "Can you help me find some good examples?\nHelp someone (to) do something; find is the base form.",
+    "tags": "grammar verb_forms practice_variant"
+  },
+  {
+    "card_id": "en-0039",
+    "front": "Fix: We plan to deploying the feature tomorrow.",
+    "back": "We plan to deploy the feature tomorrow.\nPlan to + base verb.",
+    "tags": "grammar verb_forms practice_variant"
+  },
+  {
+    "card_id": "en-0040",
+    "front": "Fill in: Yesterday she ___ (write) the tests. Now she has ___ (write) the documentation.",
+    "back": "Yesterday she wrote the tests. Now she has written the documentation.\nSimple past uses wrote; have/has takes the past participle written.",
+    "tags": "grammar tenses practice_variant"
+  },
+  {
+    "card_id": "en-0041",
+    "front": "Fix: Have you reviewed it yesterday?",
+    "back": "Did you review it yesterday?\nUse simple past with a finished time like yesterday.",
+    "tags": "grammar tenses practice_variant"
+  },
+  {
+    "card_id": "en-0042",
+    "front": "Translate: 你已經審查完了嗎？ (Ask about completion by now.)",
+    "back": "Have you reviewed it yet?\nPresent perfect uses have + past participle and connects past action to now.",
+    "tags": "grammar tenses practice_variant"
+  },
+  {
+    "card_id": "en-0043",
+    "front": "Fill in: He ___ (work) on it for three hours and is still working.",
+    "back": "He has been working on it for three hours and is still working.\nHave/has been + -ing expresses an activity continuing until now.",
+    "tags": "grammar tenses practice_variant"
+  },
+  {
+    "card_id": "en-0044",
+    "front": "Translate: 這個功能本來應該先被測試。",
+    "back": "The feature should have been tested first.\nShould have been + past participle expresses a past expectation in the passive.",
+    "tags": "grammar modal_perfect practice_variant"
+  },
+  {
+    "card_id": "en-0045",
+    "front": "Translate: 如果明天有時間，我就會幫忙。 (A real plan.)",
+    "back": "If I have time tomorrow, I'll help.\nAn open future condition usually uses present form + will.",
+    "tags": "grammar conditionals practice_variant"
+  },
+  {
+    "card_id": "en-0046",
+    "front": "Translate: 如果這個工具便宜一點，我就會買。 (Imagine a different price now.)",
+    "back": "If this tool were cheaper, I'd buy it.\nIn a standard imagined condition, use a past form (were) + would.",
+    "tags": "grammar conditionals practice_variant"
+  },
+  {
+    "card_id": "en-0047",
+    "front": "Translate: 如果我知道答案，我就會告訴你。 (I don't know it now.)",
+    "back": "If I knew the answer, I'd tell you.\nKnew marks the hypothetical; would + base verb marks the result.",
+    "tags": "grammar conditionals practice_variant"
+  },
+  {
+    "card_id": "en-0048",
+    "front": "Translate: 要是我們能負擔得起，我們就會升級。 (We can't afford it now.)",
+    "back": "If we could afford it, we would upgrade.\nUse could for hypothetical ability, not necessarily had.",
+    "tags": "grammar conditionals practice_variant"
+  },
+  {
+    "card_id": "en-0049",
+    "front": "Choose the meaning and say the two sentences in English: ① 我不會買（已決定）② 換作是我，我不會買。",
+    "back": "1. I won't buy it.\n2. If I were you, I wouldn't buy it.\nWon't expresses a real refusal or plan; wouldn't expresses a hypothetical result here.",
+    "tags": "grammar conditionals practice_variant"
+  },
+  {
+    "card_id": "en-0050",
+    "front": "Change this real plan into an imagined situation: If I get more time, I'll help.",
+    "back": "If I got more time, I'd help.\nChange both parts for the standard hypothetical pattern: get → got; will → would.",
+    "tags": "grammar conditionals practice_variant"
+  },
+  {
+    "card_id": "en-0051",
+    "front": "Translate: 如果我們當時知道，就不會這麼做。 (It's already happened.)",
+    "back": "If we had known, we wouldn't have done this.\nPast counterfactual: if + had + past participle; would have + past participle.",
+    "tags": "grammar conditionals practice_variant"
+  },
+  {
+    "card_id": "en-0052",
+    "front": "Translate: 如果沒有你的幫忙，那本來是不可能做到的。",
+    "back": "It wouldn't have been possible without your help.\nWouldn't have + past participle; been is the past participle of be.",
+    "tags": "grammar modal_perfect practice_variant"
+  },
+  {
+    "card_id": "en-0053",
+    "front": "Join using only although: The system is fast. It is difficult to maintain.",
+    "back": "Although the system is fast, it is difficult to maintain.\nDon't add but to connect the same two clauses.",
+    "tags": "grammar conjunctions practice_variant"
+  },
+  {
+    "card_id": "en-0054",
+    "front": "Translate: 我不確定這個方法明天是否會成功。",
+    "back": "I'm not sure if this approach will work tomorrow.\nHere if means whether, not a condition; will is natural.",
+    "tags": "grammar sentence_patterns practice_variant"
+  },
+  {
+    "card_id": "en-0055",
+    "front": "Translate: 我比較傾向用原本的工具。 (Use I'd rather.)",
+    "back": "I'd rather use the original tool.\nI'd rather + base verb, not to + verb.",
+    "tags": "grammar sentence_patterns practice_variant"
+  },
+  {
+    "card_id": "en-0056",
+    "front": "Translate: 即使它失敗，我們還是有備份。 (Use even if.)",
+    "back": "Even if it fails, we still have a backup.\nEven if introduces a condition that does not change the result.",
+    "tags": "grammar sentence_patterns practice_variant"
   }
 ]
