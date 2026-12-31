@@ -1,0 +1,7 @@
+{
+  "name": "english-cards",
+  "title": "English Cards",
+  "description": "Download checked grammar decks",
+  "version": "1.0.0",
+  "files": ["manifest.json", "device.json", "README.md"]
+}
