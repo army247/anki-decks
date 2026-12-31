@@ -1,0 +1,62 @@
+[
+  {
+    "card_id": "en-0001",
+    "front": "Fix: Why did they made this design?",
+    "back": "Why did they make this design?\nAfter did, use the base verb: make, not made.",
+    "tags": "grammar past_questions"
+  },
+  {
+    "card_id": "en-0002",
+    "front": "Fix: Why did this feature passed the test yesterday?",
+    "back": "Why did this feature pass the test yesterday?\nDid already marks the past, so use pass.",
+    "tags": "grammar past_questions"
+  },
+  {
+    "card_id": "en-0003",
+    "front": "Rephrase using “Can you explain…”: Why did the deployment fail?",
+    "back": "Can you explain why the deployment failed?\nUse statement word order inside the question: the deployment failed.",
+    "tags": "grammar indirect_questions"
+  },
+  {
+    "card_id": "en-0004",
+    "front": "Fix: One agent plans, and the rest executes the tasks.",
+    "back": "One agent plans, and the rest execute the tasks.\nHere, the rest means the other agents. One agent executes; several agents execute.",
+    "tags": "grammar subject_verb_agreement"
+  },
+  {
+    "card_id": "en-0005",
+    "front": "Ask why two agents worked locally but can’t communicate in production.",
+    "back": "Why did these two agents work locally but fail to communicate in production?\nAfter did, use work and fail, not worked and failed.",
+    "tags": "grammar past_questions"
+  },
+  {
+    "card_id": "en-0006",
+    "front": "Fix the noun: One of the worker is on vacation.",
+    "back": "One of the workers is on vacation.\nUse a plural noun after one of. The subject is one, so use is.",
+    "tags": "grammar plurals"
+  },
+  {
+    "card_id": "en-0007",
+    "front": "Fill in the blank: Maya is responsible ___ reviewing the code.",
+    "back": "Maya is responsible for reviewing the code.\nUse responsible for + a noun or an -ing verb.",
+    "tags": "grammar prepositions"
+  },
+  {
+    "card_id": "en-0008",
+    "front": "Join these with while: Maya writes the code. Sam reviews it.",
+    "back": "Maya writes the code, while Sam reviews it.\nHere, while means “whereas”: it contrasts two roles. A comma alone can’t join the two sentences.",
+    "tags": "grammar sentence_structure"
+  },
+  {
+    "card_id": "en-0009",
+    "front": "Fix: Although the tool is expensive, but it is useful.",
+    "back": "Although the tool is expensive, it is useful.\nUse although or but to connect the same two clauses, not both.",
+    "tags": "grammar conjunctions"
+  },
+  {
+    "card_id": "en-0010",
+    "front": "Imagine a server that is not failing now: If it ___ (fail), the agents ___ (stop) working.",
+    "back": "If it failed, the agents would stop working.\nImagined situation: if + past form, would + base verb. Real possibility: If it fails, the agents will stop working.",
+    "tags": "grammar conditionals"
+  }
+]
